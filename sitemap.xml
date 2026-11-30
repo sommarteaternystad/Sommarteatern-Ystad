@@ -32,7 +32,7 @@
   </url>
 
   <url>
-    <loc>https://sommarteaternystad.com/tillg%C3%A4nglighet.html</loc>
+    <loc>https://sommarteaternystad.com/tillganglighet.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -95,6 +95,12 @@
     <loc>https://sommarteaternystad.com/infor-ditt-besok.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sommarteaternystad.com/foreningshuset.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 
 </urlset>
